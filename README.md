@@ -8,6 +8,12 @@
 
 ## 项目
 
+主要参与开发的项目：
+
+- **[OpenAHU/AHUTong ![Stars](https://img.shields.io/github/stars/OpenAHU/AHUTong?label=Stars)](https://github.com/OpenAHU/AHUTong/)**
+  <br/>
+  一款由安大学生自主开发，集多种功能于一体的校园App。
+
 我贡献过的项目：
 
 - **[ClassIsland/ClassIsland ![Stars](https://img.shields.io/github/stars/ClassIsland/ClassIsland?label=Stars)](https://github.com/ClassIsland/ClassIsland/)**
@@ -22,7 +28,6 @@
   ![Static Badge](https://img.shields.io/badge/Python-%233776AB?style=flat-square&logo=Python&logoColor=white)
 - 我主要使用的开发工具：<br/>
   ![Static Badge](https://img.shields.io/badge/Visual_Studio_Code-%232F80ED?style=flat-square&logo=vscodium&logoColor=white)
-  ![Static Badge](https://img.shields.io/badge/Rider-%23fe9c0e?style=flat-square&logo=rider)
 
 ## 与我联系
 
