@@ -14,6 +14,10 @@
   <br/>
   一款由安大学生自主开发，集多种功能于一体的校园App。
 
+- **[MuxYang/uke-woa-repository ![Stars](https://img.shields.io/github/stars/MuxYang/uke-woa-repository?label=Stars)](https://github.com/MuxYang/uke-woa-repository/)**
+  <br/>
+  为小米平板7 (uke) 移植Windows on arm的项目。
+
 我贡献过的项目：
 
 - **[ClassIsland/ClassIsland ![Stars](https://img.shields.io/github/stars/ClassIsland/ClassIsland?label=Stars)](https://github.com/ClassIsland/ClassIsland/)**
